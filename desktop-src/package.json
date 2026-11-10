@@ -1,0 +1,21 @@
+{
+  "name": "hermes-maps-desktop",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Source of desktop/plugin.js. `npm ci && npm run build` regenerates it.",
+  "scripts": {
+    "world": "node scripts/build-world.mjs",
+    "build": "node scripts/build.mjs",
+    "test": "node --test test/*.test.mjs"
+  },
+  "dependencies": {
+    "maplibre-gl": "5.24.0"
+  },
+  "devDependencies": {
+    "esbuild": "0.25.12",
+    "react": "19.2.0",
+    "topojson-client": "3.1.0",
+    "world-atlas": "2.0.2"
+  }
+}

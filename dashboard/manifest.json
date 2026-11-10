@@ -1,0 +1,9 @@
+{
+  "name": "hermes-maps",
+  "label": "Hermes Maps",
+  "version": "0.1.0",
+  "description": "Data routes for the Hermes Maps Desktop page.",
+  "tab": { "hidden": true },
+  "entry": "index.js",
+  "api": "plugin_api.py"
+}

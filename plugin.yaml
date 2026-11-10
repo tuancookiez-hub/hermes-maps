@@ -1,0 +1,22 @@
+name: hermes-maps
+version: "0.1.0"
+description: "A live map you and Hermes share. Hermes plots places it finds on the web, flies the camera, drops pins and draws routes; you click a point or circle an area and Hermes receives it. Map tiles come from OpenFreeMap, with a bundled offline world outline as a fallback. No keys and no cost. Viewing the map sends tile requests (your IP address and the area viewed) to tiles.openfreemap.org. Plotting and place search send place names and the search text, and the visible map area when asked to search it, from this machine to photon.komoot.io, a free service with no uptime guarantee; results are kept in memory for an hour. Google Maps links and a pin's source link open in your browser only when clicked. Selections you send become chat messages and reach your model provider like anything you type. Pins, routes, camera and selections are stored in Hermes plugin storage on this machine. No background processes; the page checks for updates every 3 seconds only while the map is mounted."
+author: tuancookiez
+license: MIT
+manifest_version: 1
+kind: standalone
+requires_hermes: ">=0.22.7"
+
+provides_tools:
+  - map_open
+  - map_fly_to
+  - map_add_pins
+  - map_clear
+  - map_draw_route
+  - map_get_state
+  - map_plot_places
+  - map_search_places
+  - map_request_selection
+
+provides_hooks: []
+requires_env: []
