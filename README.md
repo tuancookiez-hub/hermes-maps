@@ -1,5 +1,7 @@
 # Hermes Maps
 
+[![License](https://img.shields.io/github/license/tuancookiez-hub/hermes-maps)](LICENSE) [![Python](https://img.shields.io/github/languages/top/tuancookiez-hub/hermes-maps)](https://github.com/tuancookiez-hub/hermes-maps) [![Hermes plugin](https://img.shields.io/badge/Hermes-plugin-Agent%20%2B%20Desktop-2563eb)](https://hermesagent.com/docs/developer-guide/plugins/) [![last commit](https://img.shields.io/github/last-commit/tuancookiez-hub/hermes-maps/main)](https://github.com/tuancookiez-hub/hermes-maps/commits/main)
+
 A live map you and Hermes share. Hermes plots what it finds on the web, moves the camera, drops pins and draws routes. You click a point or circle an area, and Hermes receives what you picked.
 
 ![Hermes Maps beside the chat](docs/images/chat-and-map.png)
